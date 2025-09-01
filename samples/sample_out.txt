@@ -1,0 +1,4 @@
+Sep 01 12:00 host sshd[111]: Failed password for invalid user [USER_REDACTED] from [IP_REDACTED] port 55555 ssh2
+Sep 01 12:01 host sshd[112]: Accepted password for [USER_REDACTED] from [IP_REDACTED] port 22 ssh2 user=[USER_REDACTED] [EMAIL_REDACTED]
+type=USER_CMD msg=audit(1725160000.123:420): pid=2345 uid=0 auid=1000 acct="[USER_REDACTED]" exe="/usr/bin/sudo" cmd="cat /etc/shadow"
+Device [MAC_REDACTED] connected
